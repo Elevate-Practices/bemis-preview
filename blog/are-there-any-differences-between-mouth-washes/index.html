@@ -28,10 +28,15 @@
 <script>try{var q=location.search;if(q.indexOf("look=apple")>-1)sessionStorage.setItem("look","apple");if(q.indexOf("look=original")>-1)sessionStorage.removeItem("look");if(sessionStorage.getItem("look")==="apple"){var l=document.createElement("link");l.rel="stylesheet";l.href="/css/apple.css?v=7050b932";document.head.appendChild(l)}}catch(e){}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bemisfamilydental.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bemisfamilydental.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Are There any Differences Between Mouth Washes?", "item": "https://bemisfamilydental.com/blog/are-there-any-differences-between-mouth-washes/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Are There any Differences Between Mouth Washes?", "url": "https://bemisfamilydental.com/blog/are-there-any-differences-between-mouth-washes/", "author": {"@type": "Organization", "name": "Bemis Family Dental"}, "publisher": {"@id": "https://bemisfamilydental.com/#practice"}}</script>
 <script type="text/elevate-delay" data-delay-src="https://www.googletagmanager.com/gtag/js?id=G-5YPCG07WBW" ></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5YPCG07WBW');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
-if(h.indexOf('tel:')===0){gtag('event','phone_call_click',{link_url:h,transport_type:'beacon'});}
-else if(h==='/book/'||h.indexOf('book.modento.io')>-1){gtag('event','book_online_click',{link_url:a.href,transport_type:'beacon'});}});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-5YPCG07WBW');</script>
+<!-- elevate-tracking --><script>(function(B){function ev(n,u){window.dataLayer=window.dataLayer||[];var g=window.gtag||function(){dataLayer.push(arguments);};g('event',n,{link_url:u,transport_type:'beacon'});}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+var h=a.getAttribute('href')||'',u=a.href,p=a.pathname+a.hash,same=a.hostname===location.hostname;
+if(h.indexOf('tel:')===0)return ev('phone_call_click',h);
+if(h.indexOf('sms:')===0)return ev('text_click',h);
+if(h.indexOf('mailto:')===0)return ev('email_click',h);
+if(a.hasAttribute('data-book')||(same&&/^\/(es\/)?book(-[a-z0-9-]+)?\/?$/.test(a.pathname))||B.some(function(b){return b.charAt(0)==='/'?(same&&p===b):u.indexOf(b)>-1;}))ev('book_online_click',u);
+},true);})(["/book", "/book/", "/es/book", "/es/book/", "/make-an-appointment/", "/es/make-an-appointment/", "/schedule-an-appointment/", "/book-an-appointment/", "/es/book-an-appointment/", "/contact/#request", "/es/contact/#request", "/contact-us/#request", "/contact-us/appointment-request/", "typeform.com", "modento.io", "getweave.com", "nexhealth.com", "dental4.me", "localmed.com", "zocdoc.com"]);</script><!-- /elevate-tracking -->
 </head>
 <body class="has-chat">
 <a class="skip" href="#main">Skip to content</a>
